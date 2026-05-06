@@ -1,8 +1,7 @@
-let numero = "";
+let somaTotal = 0;
 
-for (let i = 10; i >= 1; i--) {
+for(let i = 1; i <= 10; i++) {
+    somaTotal += i
 
-    //numero "10,9,8,7,6,5,4,3,2,1"
-    numero = `${numero} ${i}`;
-} 
-    alert(numero);
+}
+alert("o valor da soma total de 1 até 10 é");
