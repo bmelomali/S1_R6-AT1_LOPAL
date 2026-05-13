@@ -1,17 +1,18 @@
-let menu;
-do {
-    menu = Number(prompt("Escolha uma opção do MENU: 1. Inserir produto 2. Listar produtos 3. Sair"));
+let resultado = 7;
+let soma = 0;
+let numero;
+let contador = 0;
 
-    switch(menu) {
-        case 1:
-            break;
-        case 2:
-            break;
-        case 3:
-            alert("Sistema encerrado");
-            break;
-        
-    }
-} while(menu !==3); // O loop continua enquanto a opção NÃO for 3
+while(resultado != 0) {
+    
+    contador ++;
 
+    do {
+        numero = Number(prompt("Digite um número"));
+    } while (isNaN(numero));
+    soma = soma + numero;
+    resultado = numero;
+
+}
+alert("A quantidade de números digitados é " + (contador -1 )+ ", a soma total é de " + soma + " e a média séra de " + soma / (contador -1))
 
