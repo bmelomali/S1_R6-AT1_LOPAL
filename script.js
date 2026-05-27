@@ -30,14 +30,22 @@ for (let i = 0; i < 5; i++){
     }
 }
 
-let texto = "====== Produtos e orçamentos ======\n\n";
+let produtoBarato = produtos[0];
 
 for (let i = 0; i < produtos.length; i++) {
-   texto += "Produto: " + produtos[i].nomeProduto + "\n" 
-   texto += "Preço: " + produtos[i].precoProduto + "\n";
-   texto += "-----------------------------\n";
     somaTotal += produtos[i].precoProduto;
+    if (produtos[i].precoProduto < produtoBarato.precoProduto) {
+        produtoBarato = produtos[i];
+    }
 }
-texto += "Total: R$ " + somaTotal.toFixed(2) + "\n";
-alert(texto);
+
+let produtoCaro = produtos[0];
+
+for (let i = 0; i < produtos.length; i++) {
+    if (produtos[i].precoProduto > produtoCaro.precoProduto) {
+        produtoCaro = produtos[i];
+    }   
+}
+
+alert(`O produto mais barato é ${produtoBarato.nomeProduto} e custa R$${produtoBarato.precoProduto.toFixed(2)}. O produto mais caro é ${produtoCaro.nomeProduto} e custa R$${produtoCaro.precoProduto.toFixed(2)}`);
 
